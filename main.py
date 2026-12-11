@@ -4,7 +4,6 @@ meme_dict = {
             }
 
 for i in range(5):
-
     word = input("Введите непонятное слово (большими буквами!): ").upper()
     
     if word in meme_dict.keys():
